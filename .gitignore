@@ -1,0 +1,11 @@
+# Python virtual environment (anyone can recreate it with requirements.txt)
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Personal editor settings
+.vscode/

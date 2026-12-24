@@ -1,0 +1,40 @@
+======================================================================
+  PERLA — AUTOMATED TEST BUG REPORT
+  Generated : 2026-08-09 03:21:09
+======================================================================
+
+======================================================================
+[FAILED TEST]  test_login_008_intentional_fail_wrong_redirect
+[TIMESTAMP]    2026-08-09 03:23:24
+[FILE]         C:\Users\ASUS\Desktop\perla_tests\tests\test_login.py
+[SCREENSHOT]   Screenshot saved → C:\Users\ASUS\Desktop\perla_tests\screenshots\test_login_008_intentional_fail_wrong_redirect_20260809_032323.png
+[ERROR]
+tests\test_login.py:212: in test_login_008_intentional_fail_wrong_redirect
+    assert "dashboard.html" in driver.current_url, \
+E   AssertionError: login_008 INTENTIONAL FAIL — actual URL: 'http://127.0.0.1:5500/frontend/pages/profile.html'
+E   assert 'dashboard.html' in 'http://127.0.0.1:5500/frontend/pages/profile.html'
+E    +  where 'http://127.0.0.1:5500/frontend/pages/profile.html' = <selenium.webdriver.chrome.webdriver.WebDriver (session="47a6f4a2fdd4ad719d622d0d35238cac")>.current_url
+======================================================================
+
+======================================================================
+[FAILED TEST]  test_reg_009_intentional_fail_wrong_message
+[TIMESTAMP]    2026-08-09 03:29:36
+[FILE]         C:\Users\ASUS\Desktop\perla_tests\tests\test_registration.py
+[SCREENSHOT]   Screenshot saved → C:\Users\ASUS\Desktop\perla_tests\screenshots\test_reg_009_intentional_fail_wrong_message_20260809_032936.png
+[ERROR]
+tests\test_registration.py:289: in test_reg_009_intentional_fail_wrong_message
+    assert "dashboard.html" in driver.current_url, \
+E   AssertionError: reg_009 INTENTIONAL FAIL — actual URL: 'http://127.0.0.1:5500/frontend/pages/register.html'
+E   assert 'dashboard.html' in 'http://127.0.0.1:5500/frontend/pages/register.html'
+E    +  where 'http://127.0.0.1:5500/frontend/pages/register.html' = <selenium.webdriver.chrome.webdriver.WebDriver (session="902fdee9c3ff20f66cd805e7aad8ebbb")>.current_url
+======================================================================
+
+======================================================================
+  FINAL SUMMARY
+  Total   : 28
+  Passed  : 26
+  Failed  : 2
+  Errors  : 0
+  Skipped : 0
+  Status  : 1
+======================================================================
